@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "aria": "Main navigation",
+    "basics": "Vue basics",
+    "components": "Components",
+    "language": "Choose language"
+  },
+  "home": {
+    "title": "Welcome to learning Vue.",
+    "description": "This concise tutorial introduces the fundamentals of Vue and Nuxt, along with practical tips and best practices. Work through the contents below to learn the essentials quickly. For hands-on practice, type each example on your own computer as you read. Recruiters can also use this tutorial to see my skills in action: I can type every example myself, without AI assistance. Happy learning!",
+    "linksLabel": "Sample lesson pages",
+    "linksTitle": "Contents",
+    "basicsTitle": "Vue basics",
+    "basicsDescription": "An introduction to reactive data and how Vue templates work.",
+    "componentsTitle": "Components",
+    "componentsDescription": "Learn to split an interface into small, reusable parts."
+  },
+  "pages": {
+    "backHome": "Back to home",
+    "example": "Example",
+    "basics": {
+      "title": "Vue basics",
+      "description": "Vue helps connect an HTML interface to JavaScript data. When the data changes, the content on screen updates too.",
+      "sectionTitle": "Meet reactive data",
+      "paragraph": "When a value created with ref() changes, Vue automatically updates the interface that uses it. In the counter below, the number goes up each time you press the button.",
+      "note": "This small example shows how Vue keeps data and the interface in sync."
+    },
+    "components": {
+      "title": "Components",
+      "description": "Components split different parts of a page into pieces with their own template and behavior.",
+      "sectionTitle": "Break your interface into pieces",
+      "paragraph": "A heading, menu, or lesson card can each be its own Vue component. This makes the interface easier to update and reuse.",
+      "pointOne": "Create reusable interface pieces.",
+      "pointTwo": "Pass data into a component with props.",
+      "pointThree": "Send information out with events.",
+      "note": "Later, you could turn the lesson links on this page into a separate component too."
+    }
+  },
+  "footer": {
+    "tagline": "Small steps, big ideas for learning Vue.",
+    "home": "Home"
+  }
+}

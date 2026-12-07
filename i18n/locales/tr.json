@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "aria": "Ana menü",
+    "basics": "Vue temelleri",
+    "components": "Bileşenler",
+    "language": "Dil seç"
+  },
+  "home": {
+    "title": "Vue öğrenmeye hoş geldin.",
+    "description": "Bu kısa eğitimde Vue ve Nuxt’un temellerini, pratik ipuçlarını ve iyi kullanım örneklerini keşfet. Aşağıdaki içerikleri inceleyerek temel konuları kısa sürede öğrenebilirsin. Öğrendiklerini pekiştirmek için örnekleri okurken kendi bilgisayarında yazmanı öneririm. Bu eğitim, işe alım uzmanlarına becerilerimi de gösteriyor: Buradaki örneklerin tamamını yapay zekâ desteği almadan kendim yazabilirim. Keyifli okumalar!",
+    "linksLabel": "Örnek ders sayfaları",
+    "linksTitle": "İçerikler",
+    "basicsTitle": "Vue temelleri",
+    "basicsDescription": "Reaktif veriler ve Vue şablonlarının nasıl çalıştığına giriş.",
+    "componentsTitle": "Bileşenler",
+    "componentsDescription": "Arayüzü küçük, tekrar kullanılabilir parçalara ayırmayı öğren."
+  },
+  "pages": {
+    "backHome": "Ana sayfaya dön",
+    "example": "Örnek",
+    "basics": {
+      "title": "Vue temelleri",
+      "description": "Vue, HTML arayüzünü JavaScript verilerine bağlamana yardımcı olur. Veri değiştiğinde ekrandaki içerik de güncellenir.",
+      "sectionTitle": "Reaktif verilerle tanış",
+      "paragraph": "ref() ile tanımlanan bir değer değiştiğinde Vue, bu değeri kullanan arayüzü otomatik olarak yeniler. Aşağıdaki sayaçta düğmeye her bastığında sayı artar.",
+      "note": "Bu küçük örnek, Vue'nun veri ile arayüzü birlikte tutma yaklaşımını gösterir."
+    },
+    "components": {
+      "title": "Bileşenler",
+      "description": "Bileşenler, sayfanın farklı bölümlerini kendi şablonu ve davranışı olan parçalara ayırır.",
+      "sectionTitle": "Arayüzünü parçalara ayır",
+      "paragraph": "Bir başlık, menü veya ders kartı kendi Vue bileşeni olabilir. Böylece arayüzü düzenlemek ve aynı parçayı yeniden kullanmak kolaylaşır.",
+      "pointOne": "Tekrar kullanılabilir arayüz parçaları oluştur.",
+      "pointTwo": "Veriyi bileşene props ile aktar.",
+      "pointThree": "Bileşenden dışarı event ile haber ver.",
+      "note": "İleride bu sayfadaki ders bağlantılarını da ayrı bir bileşene dönüştürebilirsin."
+    }
+  },
+  "footer": {
+    "tagline": "Vue öğrenmek için küçük adımlar, büyük fikirler.",
+    "home": "Ana sayfa"
+  }
+}
