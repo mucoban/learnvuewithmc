@@ -1,8 +1,5 @@
 {
   "nav": {
-    "aria": "Ana menü",
-    "basics": "Vue temelleri",
-    "components": "Bileşenler",
     "language": "Dil seç"
   },
   "home": {
@@ -10,21 +7,11 @@
     "description": "Bu kısa eğitimde Vue ve Nuxt’un temellerini, pratik ipuçlarını ve iyi kullanım örneklerini keşfet. Aşağıdaki içerikleri inceleyerek temel konuları kısa sürede öğrenebilirsin. Öğrendiklerini pekiştirmek için örnekleri okurken kendi bilgisayarında yazmanı öneririm. Bu eğitim, işe alım uzmanlarına becerilerimi de gösteriyor: Buradaki örneklerin tamamını yapay zekâ desteği almadan kendim yazabilirim. Keyifli okumalar!",
     "linksLabel": "Örnek ders sayfaları",
     "linksTitle": "İçerikler",
-    "basicsTitle": "Vue temelleri",
-    "basicsDescription": "Reaktif veriler ve Vue şablonlarının nasıl çalıştığına giriş.",
     "componentsTitle": "Bileşenler",
-    "componentsDescription": "Arayüzü küçük, tekrar kullanılabilir parçalara ayırmayı öğren."
+    "createAppTitle": "Vue ve Nuxt Uygulaması Oluşturma"
   },
   "pages": {
     "backHome": "Ana sayfaya dön",
-    "example": "Örnek",
-    "basics": {
-      "title": "Vue temelleri",
-      "description": "Vue, HTML arayüzünü JavaScript verilerine bağlamana yardımcı olur. Veri değiştiğinde ekrandaki içerik de güncellenir.",
-      "sectionTitle": "Reaktif verilerle tanış",
-      "paragraph": "ref() ile tanımlanan bir değer değiştiğinde Vue, bu değeri kullanan arayüzü otomatik olarak yeniler. Aşağıdaki sayaçta düğmeye her bastığında sayı artar.",
-      "note": "Bu küçük örnek, Vue'nun veri ile arayüzü birlikte tutma yaklaşımını gösterir."
-    },
     "components": {
       "title": "Bileşenler",
       "description": "Bileşenler, sayfanın farklı bölümlerini kendi şablonu ve davranışı olan parçalara ayırır.",
@@ -34,6 +21,13 @@
       "pointTwo": "Veriyi bileşene props ile aktar.",
       "pointThree": "Bileşenden dışarı event ile haber ver.",
       "note": "İleride bu sayfadaki ders bağlantılarını da ayrı bir bileşene dönüştürebilirsin."
+    },
+    "createApp": {
+      "title": "Vue ve Nuxt Uygulaması Oluşturma",
+      "description": "Nuxt, uygulamana düzenli bir yapı ve kullanışlı araçlar sunan bir Vue framework’üdür. Tek bir komutla yeni bir Nuxt projesi oluşturabilirsin.",
+      "intro": "Vue ve Nuxt birlikte kullanıldığında güçlü bir ikili oluşturur. Bu nedenle işe bir Nuxt projesi oluşturarak başlamanı öneririm. Yeni bir Nuxt projesi oluşturmak için aşağıdaki komutu terminalinde çalıştır.",
+      "requirements": "Node.js ile npm ya da pnpm paket yöneticilerinden biri gereklidir.",
+      "packageManagerLabel": "Paket yöneticisi"
     }
   },
   "footer": {

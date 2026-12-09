@@ -7,11 +7,6 @@
           <span>learnvue<span class="brand-light">withmc</span></span>
         </NuxtLink>
 
-        <nav class="main-nav" :aria-label="t('nav.aria')">
-          <NuxtLink to="/vue-temelleri">{{ t("nav.basics") }}</NuxtLink>
-          <NuxtLink to="/bilesenler">{{ t("nav.components") }}</NuxtLink>
-        </nav>
-
         <label class="language-picker">
           <span class="sr-only">{{ t("nav.language") }}</span>
           <span aria-hidden="true">◎</span>

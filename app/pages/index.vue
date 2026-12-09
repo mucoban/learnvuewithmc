@@ -7,13 +7,10 @@
 
     <section class="page-list" :aria-label="t('home.linksLabel')">
       <h2>{{ t("home.linksTitle") }}</h2>
-      <NuxtLink class="page-link" to="/vue-temelleri">
+      <NuxtLink class="page-link" to="/creating-a-vue-and-nuxt-app">
         <span class="page-link-number">01</span>
         <span class="page-link-copy">
-          <span class="page-link-title">{{ t("home.basicsTitle") }}</span>
-          <span class="page-link-description">
-            {{ t("home.basicsDescription") }}
-          </span>
+          <span class="page-link-title">{{ t("home.createAppTitle") }}</span>
         </span>
         <span class="page-link-arrow" aria-hidden="true">↗</span>
       </NuxtLink>
@@ -21,9 +18,6 @@
         <span class="page-link-number">02</span>
         <span class="page-link-copy">
           <span class="page-link-title">{{ t("home.componentsTitle") }}</span>
-          <span class="page-link-description">
-            {{ t("home.componentsDescription") }}
-          </span>
         </span>
         <span class="page-link-arrow" aria-hidden="true">↗</span>
       </NuxtLink>
