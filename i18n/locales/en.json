@@ -7,20 +7,19 @@
     "description": "This concise tutorial introduces the fundamentals of Vue and Nuxt, along with practical tips and best practices. Work through the contents below to learn the essentials quickly. For hands-on practice, type each example on your own computer as you read. Recruiters can also use this tutorial to see my skills in action: I can type every example myself, without AI assistance. Happy learning!",
     "linksLabel": "Sample lesson pages",
     "linksTitle": "Contents",
-    "componentsTitle": "Components",
+    "componentsTitle": "Sending props from parent to child",
     "createAppTitle": "Creating a Vue and Nuxt App"
   },
   "pages": {
     "backHome": "Back to home",
     "components": {
-      "title": "Components",
-      "description": "Components split different parts of a page into pieces with their own template and behavior.",
-      "sectionTitle": "Break your interface into pieces",
-      "paragraph": "A heading, menu, or lesson card can each be its own Vue component. This makes the interface easier to update and reuse.",
-      "pointOne": "Create reusable interface pieces.",
-      "pointTwo": "Pass data into a component with props.",
-      "pointThree": "Send information out with events.",
-      "note": "Later, you could turn the lesson links on this page into a separate component too."
+      "title": "Sending props from parent to child",
+      "description": "You can pass values, called props, to child components. A child can receive and process them, allowing you to reuse the same component in many places with different values. In the example below, the parent passes its myName value to the child as a prop named name.",
+      "withDefaultsDescription": "Sometimes a prop needs a default value. In those cases, you can use the withDefaults feature to define default values for props.",
+      "examplesTitle": "Examples",
+      "previewDescription": "name is given as 'A'.",
+      "previewBDescription": "name is given as 'B'.",
+      "previewDefaultDescription": "name is not given at all."
     },
     "createApp": {
       "title": "Creating a Vue and Nuxt App",

@@ -87,7 +87,9 @@ select {
   border-radius: 11px;
   background: #e6f4d5;
   color: #188158;
-  font: 700 13px "DM Mono", monospace;
+  font:
+    700 13px "DM Mono",
+    monospace;
   letter-spacing: -1.4px;
 }
 
@@ -95,7 +97,6 @@ select {
   color: #6e8178;
   font-weight: 500;
 }
-
 
 .language-picker {
   display: flex;
@@ -150,7 +151,9 @@ select {
   h1 {
     margin: 14px 0 16px;
     color: $ink;
-    font: 700 clamp(36px, 6vw, 54px) / 1.12 Manrope, sans-serif;
+    font:
+      700 clamp(36px, 6vw, 54px) / 1.12 Manrope,
+      sans-serif;
     letter-spacing: -2.4px;
   }
 }
@@ -169,7 +172,9 @@ select {
   h2 {
     margin: 0 0 15px;
     color: $ink;
-    font: 700 17px Manrope, sans-serif;
+    font:
+      700 17px Manrope,
+      sans-serif;
   }
 }
 
@@ -186,7 +191,9 @@ select {
 
 .page-link-number {
   color: #91a197;
-  font: 12px "DM Mono", monospace;
+  font:
+    12px "DM Mono",
+    monospace;
 }
 
 .page-link-copy {
@@ -196,7 +203,9 @@ select {
 
 .page-link-title {
   color: $ink;
-  font: 700 15px Manrope, sans-serif;
+  font:
+    700 15px Manrope,
+    sans-serif;
 }
 
 .page-link-arrow {
@@ -225,7 +234,9 @@ select {
   h2 {
     margin: 0 0 12px;
     color: $ink;
-    font: 700 21px Manrope, sans-serif;
+    font:
+      700 21px Manrope,
+      sans-serif;
   }
 
   p {
@@ -239,6 +250,11 @@ select {
   }
 }
 
+.child-preview {
+  width: 100%;
+  margin: 0 auto;
+}
+
 .lesson-example {
   overflow: hidden;
   margin: 26px 0 22px;
@@ -250,7 +266,9 @@ select {
     overflow-x: auto;
     margin: 0;
     padding: 22px 24px 25px;
-    font: 12px / 1.8 "DM Mono", monospace;
+    font:
+      12px / 1.8 "DM Mono",
+      monospace;
   }
 }
 
@@ -262,7 +280,9 @@ select {
   padding: 8px 16px;
   border-bottom: 1px solid rgb(255 255 255 / 10%);
   color: #9eb2a6;
-  font: 10px "DM Mono", monospace;
+  font:
+    10px "DM Mono",
+    monospace;
 }
 
 .package-manager-switch {
@@ -293,7 +313,9 @@ select {
   padding: 13px 20px;
   border-bottom: 1px solid rgb(255 255 255 / 10%);
   color: #9eb2a6;
-  font: 10px "DM Mono", monospace;
+  font:
+    10px "DM Mono",
+    monospace;
   letter-spacing: 1px;
 }
 
@@ -364,7 +386,6 @@ select {
     height: 33px;
   }
 
-  
   .language-picker {
     gap: 4px;
     height: 33px;
@@ -414,7 +435,6 @@ select {
     padding: 0 12px;
   }
 
-  
   .language-picker {
     font-size: 11px;
   }
@@ -427,5 +447,4 @@ select {
     gap: 12px;
     padding: 17px 14px;
   }
-
 }

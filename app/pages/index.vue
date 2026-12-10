@@ -14,7 +14,7 @@
         </span>
         <span class="page-link-arrow" aria-hidden="true">↗</span>
       </NuxtLink>
-      <NuxtLink class="page-link" to="/bilesenler">
+      <NuxtLink class="page-link" to="/sending-props-from-parent-to-child">
         <span class="page-link-number">02</span>
         <span class="page-link-copy">
           <span class="page-link-title">{{ t("home.componentsTitle") }}</span>
