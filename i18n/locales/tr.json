@@ -31,7 +31,9 @@
     },
     "exposing": {
       "title": "Child bileşenin değerlerini parent bileşene aktarma",
-      "description": "Child bileşenin değerlerini parent bileşene nasıl açabileceğini öğren."
+      "description": "Bazen bir child bileşeni parent bileşenden yönetmen gerekebilir. Böyle durumlarda Vue’nun {code} özelliğiyle child bileşenin metotlarını ve değerlerini parent bileşene açabilirsin. Örnekte Child03 bir count değeri tutar ve increment fonksiyonu bu değeri artırır. Bileşen bu fonksiyonu parent’a açar; parent’taki butona tıklayarak fonksiyonu çalıştırabilirsin.",
+      "incrementButton": "Parent'tan child'ı artır",
+      "exampleTitle": "Örnek"
     }
   },
   "footer": {

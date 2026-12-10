@@ -31,7 +31,9 @@
     },
     "exposing": {
       "title": "Exposing child's values to the parent",
-      "description": "Learn how a child component can expose values to its parent component."
+      "description": "Sometimes you need to control a child component from its parent. In these cases, Vue’s {code} feature lets you make the child’s methods and values available to the parent. Here’s how it works: Child03 keeps a count value, and its increment function increases that count. The component exposes the function to the parent, where a button lets you trigger it.",
+      "incrementButton": "Increment child from parent",
+      "exampleTitle": "Example"
     }
   },
   "footer": {
