@@ -8,7 +8,8 @@
     "linksLabel": "Sample lesson pages",
     "linksTitle": "Contents",
     "componentsTitle": "Sending props from parent to child",
-    "createAppTitle": "Creating a Vue and Nuxt App"
+    "createAppTitle": "Creating a Vue and Nuxt App",
+    "exposingTitle": "Exposing child's values to the parent"
   },
   "pages": {
     "backHome": "Back to home",
@@ -27,6 +28,10 @@
       "intro": "Vue and Nuxt make a powerful combination. That’s why I recommend starting with a Nuxt project. Run the command below in your terminal to create one.",
       "requirements": "Node.js and either npm or pnpm are required.",
       "packageManagerLabel": "Package manager"
+    },
+    "exposing": {
+      "title": "Exposing child's values to the parent",
+      "description": "Learn how a child component can expose values to its parent component."
     }
   },
   "footer": {

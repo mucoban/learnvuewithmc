@@ -7,17 +7,24 @@
 
     <section class="page-list" :aria-label="t('home.linksLabel')">
       <h2>{{ t("home.linksTitle") }}</h2>
-      <NuxtLink class="page-link" to="/creating-a-vue-and-nuxt-app">
+      <NuxtLink class="page-link" to="/01-creating-a-vue-and-nuxt-app">
         <span class="page-link-number">01</span>
         <span class="page-link-copy">
           <span class="page-link-title">{{ t("home.createAppTitle") }}</span>
         </span>
         <span class="page-link-arrow" aria-hidden="true">↗</span>
       </NuxtLink>
-      <NuxtLink class="page-link" to="/sending-props-from-parent-to-child">
+      <NuxtLink class="page-link" to="/02-sending-props-from-parent-to-child">
         <span class="page-link-number">02</span>
         <span class="page-link-copy">
           <span class="page-link-title">{{ t("home.componentsTitle") }}</span>
+        </span>
+        <span class="page-link-arrow" aria-hidden="true">↗</span>
+      </NuxtLink>
+      <NuxtLink class="page-link" to="/03-exposing-childs-values-to-the-parent">
+        <span class="page-link-number">03</span>
+        <span class="page-link-copy">
+          <span class="page-link-title">{{ t("home.exposingTitle") }}</span>
         </span>
         <span class="page-link-arrow" aria-hidden="true">↗</span>
       </NuxtLink>

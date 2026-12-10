@@ -8,7 +8,8 @@
     "linksLabel": "Örnek ders sayfaları",
     "linksTitle": "İçerikler",
     "componentsTitle": "Üst bileşenden alt bileşene props gönderme",
-    "createAppTitle": "Vue ve Nuxt Uygulaması Oluşturma"
+    "createAppTitle": "Vue ve Nuxt Uygulaması Oluşturma",
+    "exposingTitle": "Child bileşenin değerlerini parent bileşene aktarma"
   },
   "pages": {
     "backHome": "Ana sayfaya dön",
@@ -27,6 +28,10 @@
       "intro": "Vue ve Nuxt birlikte kullanıldığında güçlü bir ikili oluşturur. Bu nedenle işe bir Nuxt projesi oluşturarak başlamanı öneririm. Yeni bir Nuxt projesi oluşturmak için aşağıdaki komutu terminalinde çalıştır.",
       "requirements": "Node.js ile npm ya da pnpm paket yöneticilerinden biri gereklidir.",
       "packageManagerLabel": "Paket yöneticisi"
+    },
+    "exposing": {
+      "title": "Child bileşenin değerlerini parent bileşene aktarma",
+      "description": "Child bileşenin değerlerini parent bileşene nasıl açabileceğini öğren."
     }
   },
   "footer": {
