@@ -7,7 +7,9 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "github-build": "NUXT_APP_BASE_URL=/learnvuewithmc/ nuxt generate",
+    "github-deploy": "npx gh-pages -d .output/public --nojekyll"
   },
   "dependencies": {
     "@nuxtjs/i18n": "^10.8.0",
